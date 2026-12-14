@@ -1,0 +1,19 @@
+{
+  "teamId": "T0MOCK0001",
+  "teamName": "Mock Workspace",
+  "botUserId": "U0MOCKBOT",
+  "botId": "B0MOCKBOT",
+  "tokens": [
+    { "token": "mock-bot-token-not-a-real-secret", "scopes": [ "chat:write", "im:write", "users:read.email" ] },
+    { "token": "mock-bot-token-chat-write-only", "scopes": [ "chat:write" ] },
+    { "token": "mock-bot-token-without-email-scope", "scopes": [ "chat:write", "im:write" ] }
+  ],
+  "users": [
+    { "id": "U0MOCK001", "name": "yamada", "realName": "山田 太郎", "email": "taro.yamada@example.com" },
+    { "id": "U0MOCK002", "name": "sato", "realName": "佐藤 花子", "email": "hanako.sato@example.com" },
+    { "id": "U0MOCK003", "name": "suzuki", "realName": "鈴木 一郎", "email": "ichiro.suzuki@example.com" },
+    { "id": "W0MOCK004", "name": "tanaka", "realName": "田中 次郎", "email": "jiro.tanaka@example.com" },
+    { "id": "U0MOCK009", "name": "retired", "realName": "退職 済子", "email": "retired@example.com", "deleted": true },
+    { "id": "U0MOCKBOT", "name": "elaphos-notifier", "realName": "Elaphos 通知", "isBot": true }
+  ]
+}

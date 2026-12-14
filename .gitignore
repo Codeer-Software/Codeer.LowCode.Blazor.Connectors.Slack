@@ -424,3 +424,14 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Claude Code (個人の設定。共有する設定は .claude/settings.json)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Example (手元の設定・生成物)
+Source/Example/Design/designer.settings.Development.json
+Source/Example/Design/.ide/
+*.db
+*.db-shm
+*.db-wal

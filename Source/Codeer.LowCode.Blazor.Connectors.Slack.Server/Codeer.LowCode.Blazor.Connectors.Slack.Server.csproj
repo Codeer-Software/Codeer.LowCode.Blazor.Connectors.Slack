@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<Version>0.1.0</Version>
+		<PackageIcon>IconNuget.png</PackageIcon>
+		<Authors>Codeer</Authors>
+		<Company>Codeer</Company>
+		<Description>Slack connector for Elaphos. Sends a notification to the direct message of one Slack user through the Slack Web API with a bot token (auth.test, conversations.open and chat.postMessage), and looks up a member ID by email address (users.lookupByEmail).</Description>
+		<PackageProjectUrl>https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Slack</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Slack</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>Blazor;LowCode;Codeer;Elaphos;Slack;Notification;Connector</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageReleaseNotes>Initial release.</PackageReleaseNotes>
+		<PackageId>Codeer.LowCode.Blazor.Connectors.Slack.Server</PackageId>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- テストだけに internal を見せる (製品アセンブリへの IVT は出さない) -->
+		<AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleTo">
+			<_Parameter1>Codeer.LowCode.Blazor.Connectors.Slack.Test</_Parameter1>
+		</AssemblyAttribute>
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\README.md" Pack="true" PackagePath="\" />
+		<None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\IconNuget.png" Pack="true" PackagePath="\" Visible="false" />
+	</ItemGroup>
+
+</Project>

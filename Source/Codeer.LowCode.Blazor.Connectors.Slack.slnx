@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Example/">
+    <Project Path="Example/LowCodeApp.Client.Shared/LowCodeApp.Client.Shared.csproj" />
+    <Project Path="Example/LowCodeApp.Client/LowCodeApp.Client.csproj" />
+    <Project Path="Example/LowCodeApp.Server/LowCodeApp.Server.csproj" />
+  </Folder>
+  <Project Path="Codeer.LowCode.Blazor.Connectors.Slack.SeleniumTest/Codeer.LowCode.Blazor.Connectors.Slack.SeleniumTest.csproj" />
+  <Project Path="Codeer.LowCode.Blazor.Connectors.Slack.Server/Codeer.LowCode.Blazor.Connectors.Slack.Server.csproj" />
+  <Project Path="Codeer.LowCode.Blazor.Connectors.Slack.Test/Codeer.LowCode.Blazor.Connectors.Slack.Test.csproj" />
+  <Project Path="Slack.Mock/Slack.Mock.csproj" />
+</Solution>
